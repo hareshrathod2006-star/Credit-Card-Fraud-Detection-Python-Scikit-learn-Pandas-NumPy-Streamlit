@@ -27,7 +27,7 @@ The project uses a credit card transaction dataset containing 284,807 transactio
 
 The dataset is highly imbalanced, with fraudulent transactions representing a very small proportion of all transactions.
 
-*Dataset source: [Add the original dataset link here.]*
+*Dataset source: [(https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud?utm_source=chatgpt.com)]*
 
 ## 3. Data Cleaning and Preprocessing
 
